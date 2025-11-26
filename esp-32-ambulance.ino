@@ -3,8 +3,8 @@
 #include <ESP8266WebServer.h>
 
 // Replace with your network credentials
-const char* ssid = "new";
-const char* password = "12345678";
+const char* ssid = "YOUR WIFI_ID";
+const char* password = "YOUR-WIFI_PASSWORD";
 
 ESP8266WebServer server(80);
 
