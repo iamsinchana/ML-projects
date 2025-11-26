@@ -9,7 +9,7 @@ import requests
 model = YOLO("runs/detect/ambulance-detection/weights/best.pt")
 
 # IP address
-ESP_IP = "192.168.248.111"
+ESP_IP = "<your IP address>"
 
 def send_esp_command(color):
     try:
