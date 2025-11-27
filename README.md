@@ -28,16 +28,16 @@ Smart Ambulance Detection is a YOLO computer-vision based system designed to aut
 ## 🛠️ Installation
 
 ### 1️⃣ Clone the repository  
-git clone https://github.com/iamsinchana/smart-ambulance-detection.git
-cd smart-ambulance-detection
+```git clone https://github.com/iamsinchana/smart-ambulance-detection.git```
+```cd smart-ambulance-detection```
 
 
 ### 2️⃣ (Optional but recommended) Create a virtual environment
-python3 -m venv venv
-source venv/bin/activate     # macOS/Linux
+```python3 -m venv venv```
+```source venv/bin/activate```     # macOS/Linux
 # OR
-venv\Scripts\activate        # Windows
+```venv\Scripts\activate```        # Windows
 
 ### 3️⃣ Install required libraries
-pip install -r requirements.txt
+```pip install -r requirements.txt```
 
