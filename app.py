@@ -24,7 +24,7 @@ def send_esp_command(color):
 # Streamlit configurations
 st.set_page_config(page_title="Smart Ambulance Detection", layout="wide")
 
-# Custom CSS as you provided to make dark theme and lights glowing
+# Custom CSS provided to make dark theme and lights glowing
 st.markdown("""
 <style>
     .stApp, .main { background-color: #121212; color: white; }
@@ -51,7 +51,6 @@ with right:
     When an ambulance is detected:  
     <br><br>
     • 🟢 Traffic light turns green  
-    • 🔊 Siren alert is triggered  
     • 🚦 Emergency lane is opened  
     <br><br>
     Works with **live camera feed**, **uploaded videos**, and **images**.
