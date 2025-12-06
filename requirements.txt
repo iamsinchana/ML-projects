@@ -4,3 +4,4 @@ dill
 numpy
 pillow
 streamlit
+ultralytics
